@@ -442,3 +442,17 @@ entries:
         pages: [1, 6, 10, 11]
         topic_group: "Unit9 会議のファシリテーション"
         document_date: 2026-11-15
+  - post: "2026-11-21-power-electronics-customer-project-manager-interview.md"
+    recorded_at: 2026-11-21
+    status: current
+    topic: "Business / Interview: anonymized technical customer project manager for power electronics"
+    source_selection: guided
+    learning_sources: ["20261025_Unit8__振り返り_教材.pdf"]
+    learning_source_details:
+      - source_file: "20261025_Unit8__振り返り_教材.pdf"
+        pages: [3, 6, 7, 11]
+        topic_group: "Unit8 振り返り"
+        document_date: 2026-10-25
+    source_url: "https://jobs.bosch.com/en/job/REF295342Q-technical-customer-project-manager-power-electronics-products-purojekutomaneja"
+    source_checked_at: 2026-11-21
+    note: "Explicitly requested job-specific practice; revisits previously used interview themes. Candidate and work-history details are fictionalized and generalized."

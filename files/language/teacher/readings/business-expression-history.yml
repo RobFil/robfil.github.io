@@ -214,3 +214,12 @@ entries:
     learning_sources: ["20261115_Unit9_会議のファシリテーション_教材.pdf"]
     pages: [1, 6, 10, 11]
     note: "Guided repeat for the explicitly requested role-play scenario 2."
+  - post: "2026-11-21-power-electronics-customer-project-manager-interview.md"
+    recorded_at: 2026-11-21
+    status: current
+    expressions: ["～のおかげで", "～と感じています", "～てみるのもよいかと思います", "～を次のアクションとして進める"]
+    source_selection: guided
+    topic: "Business / Interview: anonymized technical customer project manager for power electronics"
+    learning_sources: ["20261025_Unit8__振り返り_教材.pdf"]
+    pages: [3, 6, 7, 11]
+    note: "Explicitly requested job-specific dialogue; expressions selected from accepted Unit 8 reflection material and repeated for this interview scenario."

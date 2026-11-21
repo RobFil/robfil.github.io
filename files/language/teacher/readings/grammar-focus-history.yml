@@ -1069,3 +1069,17 @@ entries:
         topic_group: "Unit9 会議のファシリテーション"
         document_date: 2026-11-15
     note: "Guided repeat: expressions selected to realize role-play 2 from the explicitly requested Unit 9 source."
+  - post: "2026-11-21-power-electronics-customer-project-manager-interview.md"
+    recorded_at: 2026-11-21
+    status: current
+    rotation_cycle: 1
+    grammar: ["～のおかげで", "～がうまくいかなかったと感じています", "～てみるのもよいかと思います", "～を次のアクションとして進める"]
+    source_selection: guided
+    learning_sources: ["20261025_Unit8__振り返り_教材.pdf"]
+    topic: "Business / Interview: anonymized technical customer project manager for power electronics"
+    learning_source_details:
+      - source_file: "20261025_Unit8__振り返り_教材.pdf"
+        pages: [3, 6, 7, 11]
+        topic_group: "Unit8 振り返り"
+        document_date: 2026-10-25
+    note: "Explicitly requested job-specific interview; revisits the interview theme and Unit 8 reflection expressions. Candidate profile is intentionally generalized and fictionalized."
