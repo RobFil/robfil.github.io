@@ -21,11 +21,6 @@ title: Japanese Reading
       <h2>Reading texts</h2>
       <p>Original texts about everyday life, travel, science, and work.</p>
     </a>
-    <a class="portal-card" data-index="02" href="{{ '/career/' | relative_url }}">
-      <span class="portal-kicker">CAREER NOTES</span>
-      <h2>Career</h2>
-      <p>Technical notes on motor control and Japanese interview preparation.</p>
-    </a>
     <a class="portal-card" data-index="03" href="{{ '/travel/' | relative_url }}">
       <span class="portal-kicker">JAPAN TRAVEL LOG</span>
       <h2>Travel</h2>
