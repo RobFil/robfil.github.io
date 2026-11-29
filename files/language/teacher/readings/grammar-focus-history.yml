@@ -1083,3 +1083,99 @@ entries:
         topic_group: "Unit8 振り返り"
         document_date: 2026-10-25
     note: "Explicitly requested job-specific interview; revisits the interview theme and Unit 8 reflection expressions. Candidate profile is intentionally generalized and fictionalized."
+  - post: "2026-11-28-unit10-inverter-demo-dialog.md"
+    recorded_at: 2026-11-28
+    status: current
+    rotation_cycle: 1
+    grammar: ["本日は～についてご説明します", "まず～、次に～、最後に～", "～をご覧ください", "ご覧のとおり、～", "ここで特に注目していただきたいのは～です", "それでは、実際に～してみます"]
+    source_selection: guided
+    learning_sources: ["20261128_Unit10_プレゼンテーション・デモ_教材.pdf"]
+    topic: "Business / Unit 10: demonstrating a new inverter inspection dashboard"
+    learning_source_details:
+      - source_file: "20261128_Unit10_プレゼンテーション・デモ_教材.pdf"
+        pages: [1, 2, 5, 8]
+        topic_group: "Unit10 プレゼンテーション・デモ"
+        document_date: 2026-11-28
+  - post: "2026-11-28-takamatsu-garden-and-yashima.md"
+    recorded_at: 2026-11-28
+    status: current
+    rotation_cycle: 1
+    grammar: ["～のは", "～のが", "～のを"]
+    source_selection: guided
+    learning_sources: ["38課名詞句のは・のが・のを.pdf"]
+    topic: "Everyday life / Travel: a slow day in Takamatsu"
+    learning_source_details:
+      - source_file: "38課名詞句のは・のが・のを.pdf"
+        pages: [1, 2, 3, 4, 5, 6]
+        topic_group: "38課名詞句のは・のが・のを"
+        document_date: null
+  - post: "2026-11-28-kochi-market-and-castle.md"
+    recorded_at: 2026-11-28
+    status: current
+    rotation_cycle: 1
+    grammar: ["～ば～ほど", "～にしては", "なかなか～ない"]
+    source_selection: guided
+    learning_sources: ["35課条件形～ば～ほど.pdf", "にしては解説文.pdf", "なかなか～ない説明文.pdf"]
+    topic: "Everyday life / Travel: food and history in Kochi"
+    learning_source_details:
+      - source_file: "35課条件形～ば～ほど.pdf"
+        pages: [1]
+        topic_group: "35課条件形～ば～ほど"
+        document_date: null
+      - source_file: "にしては解説文.pdf"
+        pages: [1]
+        topic_group: "にしては解説文"
+        document_date: null
+      - source_file: "なかなか～ない説明文.pdf"
+        pages: [1]
+        topic_group: "なかなか～ない説明文"
+        document_date: null
+  - post: "2026-11-28-matsuyama-castle-dogo.md"
+    recorded_at: 2026-11-28
+    status: current
+    rotation_cycle: 1
+    grammar: ["～に限らず", "～にわたって", "～わけにはいかない"]
+    source_selection: guided
+    learning_sources: ["AIに限り・に限らず説明と例文①.pdf", "かけて・わたって説明と例文.pdf", "わけにはいかない説明文①.pdf"]
+    topic: "Everyday life / Travel: a day between Matsuyama Castle and Dogo Onsen"
+    learning_source_details:
+      - source_file: "AIに限り・に限らず説明と例文①.pdf"
+        pages: [1]
+        topic_group: "AIに限り・に限らず説明と例文①"
+        document_date: null
+      - source_file: "かけて・わたって説明と例文.pdf"
+        pages: [1, 2]
+        topic_group: "かけて・わたって説明と例文"
+        document_date: null
+      - source_file: "わけにはいかない説明文①.pdf"
+        pages: [1]
+        topic_group: "わけにはいかない説明文①"
+        document_date: null
+  - post: "2026-11-28-weekend-plan-noun-clauses.md"
+    recorded_at: 2026-11-28
+    status: current
+    rotation_cycle: 1
+    grammar: ["～のは", "～のが", "～のを"]
+    source_selection: guided
+    learning_sources: ["38課のはのがのを練習問題.pdf"]
+    topic: "Everyday life / Planning a neighborhood exchange event"
+    learning_source_details:
+      - source_file: "38課のはのがのを練習問題.pdf"
+        pages: [1, 2, 3]
+        topic_group: "38課 のは・のが・のを"
+        document_date: null
+    note: "Guided repeat: the learner requested one text from each of two newly accepted PDFs covering this same grammar set."
+  - post: "2026-11-28-library-book-club-dialog.md"
+    recorded_at: 2026-11-28
+    status: current
+    rotation_cycle: 1
+    grammar: ["～のは", "～のが", "～のを"]
+    source_selection: guided
+    learning_sources: ["38課のは・のが・のをワークシート.pdf"]
+    topic: "Everyday life / Joining a local library book club"
+    learning_source_details:
+      - source_file: "38課のは・のが・のをワークシート.pdf"
+        pages: [1, 3, 4]
+        topic_group: "38課 のは・のが・のを"
+        document_date: null
+    note: "Guided repeat: the learner requested one text from each of two newly accepted PDFs covering this same grammar set."

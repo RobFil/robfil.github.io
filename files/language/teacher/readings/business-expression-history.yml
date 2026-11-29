@@ -223,3 +223,11 @@ entries:
     learning_sources: ["20261025_Unit8__振り返り_教材.pdf"]
     pages: [3, 6, 7, 11]
     note: "Explicitly requested job-specific dialogue; expressions selected from accepted Unit 8 reflection material and repeated for this interview scenario."
+  - post: "2026-11-28-unit10-inverter-demo-dialog.md"
+    recorded_at: 2026-11-28
+    status: current
+    expressions: ["本日は～についてご説明します", "まず～、次に～、最後に～", "～をご覧ください", "ご覧のとおり、～", "ここで特に注目していただきたいのは～です", "それでは、実際に～してみます"]
+    source_selection: guided
+    topic: "Business / Unit 10: demonstrating a new inverter inspection dashboard"
+    learning_sources: ["20261128_Unit10_プレゼンテーション・デモ_教材.pdf"]
+    pages: [1, 2, 5, 8]
