@@ -132,7 +132,7 @@ entries:
 
   - post: "2026-10-31-unit9-control-schedule-dialog.md"
     recorded_at: 2026-10-31
-    status: current
+    status: archived
     expressions: ["本日の会議の目的は～ことです", "～についてご意見はありますか", "論点を整理しましょう", "この件は一度保留にします"]
     learning_sources: ["20261031_Unit9_会議のファシリテーション_教材.pdf"]
     pages: [2, 3]
@@ -159,7 +159,7 @@ entries:
     pages: [1, 2, 3, 4, 9]
   - post: "2026-11-01-japan-career-exploration-interview.md"
     recorded_at: 2026-11-01
-    status: current
+    status: removed
     expressions: ["これまでの経験を生かす", "～のではないかと考えています", "現時点では具体的な募集がないことも承知しております"]
     source_selection: guided
     learning_sources: ["20261025_Unit8__振り返り_教材.pdf"]
@@ -216,7 +216,7 @@ entries:
     note: "Guided repeat for the explicitly requested role-play scenario 2."
   - post: "2026-11-21-power-electronics-customer-project-manager-interview.md"
     recorded_at: 2026-11-21
-    status: current
+    status: removed
     expressions: ["～のおかげで", "～と感じています", "～てみるのもよいかと思います", "～を次のアクションとして進める"]
     source_selection: guided
     topic: "Business / Interview: anonymized technical customer project manager for power electronics"

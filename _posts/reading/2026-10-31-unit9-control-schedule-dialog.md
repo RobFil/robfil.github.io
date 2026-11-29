@@ -3,6 +3,7 @@ layout: reading
 title: "Unit 9：試験日程を決める会議"
 date: 2026-10-31
 categories: [reading]
+archived: true
 topic: Business
 level: N2
 reading_time_minutes: 10

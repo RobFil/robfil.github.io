@@ -3,6 +3,7 @@ layout: reading
 title: "久しぶりの市民プール"
 date: 2026-11-14
 categories: [reading]
+archived: true
 topic: "Everyday life"
 level: N2
 reading_time_minutes: 10

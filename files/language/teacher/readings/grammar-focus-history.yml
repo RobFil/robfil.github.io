@@ -324,7 +324,7 @@ entries:
 
   - post: "2026-10-31-unit9-control-schedule-dialog.md"
     recorded_at: 2026-10-31
-    status: current
+    status: archived
     grammar: ["本日の会議の目的は～ことです", "～についてご意見はありますか", "論点を整理しましょう", "この件は一度保留にします"]
     source_selection: guided
     learning_sources: ["20261031_Unit9_会議のファシリテーション_教材.pdf"]
@@ -855,7 +855,7 @@ entries:
         document_date: 2026-09-18
   - post: "2026-11-01-japan-career-exploration-interview.md"
     recorded_at: 2026-11-01
-    status: current
+    status: removed
     grammar: ["～たことで", "～のではないかと考えています"]
     source_selection: guided
     learning_sources: ["20261025_Unit8__振り返り_教材.pdf"]
@@ -928,7 +928,7 @@ entries:
 
   - post: "2026-11-08-electric-drive-project-interview.md"
     recorded_at: 2026-11-08
-    status: current
+    status: removed
     grammar: ["そのうえで"]
     source_selection: guided
     topic: "Business / Career: electric drive project interview"
@@ -982,7 +982,7 @@ entries:
     source_checked_at: 2026-11-08
   - post: "2026-11-14-local-pool-first-swim.md"
     recorded_at: 2026-11-14
-    status: current
+    status: archived
     rotation_cycle: 1
     grammar: ["もし~たら", "いくら~ても", "ちっとも～ない"]
     source_selection: guided
@@ -1008,7 +1008,7 @@ entries:
         document_date: 2026-11-08
   - post: "2026-11-15-new-year-card-sheep-design.md"
     recorded_at: 2026-11-15
-    status: current
+    status: removed
     rotation_cycle: 1
     grammar: ["～をきっかけに"]
     source_selection: random
@@ -1019,7 +1019,7 @@ entries:
     source_checked_at: 2026-11-15
   - post: "2026-11-15-edo-tea-utensils-return.md"
     recorded_at: 2026-11-15
-    status: current
+    status: removed
     rotation_cycle: 1
     grammar: ["～とされている"]
     source_selection: random
@@ -1071,7 +1071,7 @@ entries:
     note: "Guided repeat: expressions selected to realize role-play 2 from the explicitly requested Unit 9 source."
   - post: "2026-11-21-power-electronics-customer-project-manager-interview.md"
     recorded_at: 2026-11-21
-    status: current
+    status: removed
     rotation_cycle: 1
     grammar: ["～のおかげで", "～がうまくいかなかったと感じています", "～てみるのもよいかと思います", "～を次のアクションとして進める"]
     source_selection: guided

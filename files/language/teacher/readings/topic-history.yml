@@ -267,7 +267,7 @@ entries:
     note: "Aktuelle Nachricht dieser Woche ausdrücklich gewünscht."
   - post: "2026-10-31-unit9-control-schedule-dialog.md"
     recorded_at: 2026-10-31
-    status: current
+    status: archived
     topic: "Business / Unit 9: モーター制御装置の評価試験日程を決める会議"
   - post: "2026-10-31-unit9-meeting-facilitation-article.md"
     recorded_at: 2026-10-31
@@ -312,7 +312,7 @@ entries:
     topic: "Business / Power electronics: adapting the current command for a new motor"
   - post: "2026-11-01-japan-career-exploration-interview.md"
     recorded_at: 2026-11-01
-    status: current
+    status: removed
     topic: "Business / Career exploration: technical leadership and future Japan-related work"
     note: "Explicitly requested career interview; intentionally revisits the archived interview theme with a future Japan-related career focus."
 
@@ -340,7 +340,7 @@ entries:
     topic: "Business / Unit 9: planning an international factory tour"
   - post: "2026-11-08-electric-drive-project-interview.md"
     recorded_at: 2026-11-08
-    status: current
+    status: removed
     topic: "Business / Career: electric drive project interview"
     note: "Interview topic explicitly requested; revisits career preparation for an electric drive project role."
 
@@ -371,7 +371,7 @@ entries:
     source_checked_at: 2026-11-08
   - post: "2026-11-14-local-pool-first-swim.md"
     recorded_at: 2026-11-14
-    status: current
+    status: archived
     topic: "Everyday life / Leisure: returning to the local public pool after a long break"
     source_selection: guided
     learning_sources: ["みんなの日本語表出副詞.pdf"]
@@ -393,7 +393,7 @@ entries:
         document_date: 2026-11-08
   - post: "2026-11-15-new-year-card-sheep-design.md"
     recorded_at: 2026-11-15
-    status: current
+    status: removed
     topic: "News / Design: the sheep motif returning to Japanese New Year mail after 24 years"
     source_selection: random
     learning_sources: ["general_n2"]
@@ -402,7 +402,7 @@ entries:
     source_checked_at: 2026-11-15
   - post: "2026-11-15-edo-tea-utensils-return.md"
     recorded_at: 2026-11-15
-    status: current
+    status: removed
     topic: "News / History and culture: Edo-period tea utensils returning to Japan after about 200 years"
     source_selection: random
     learning_sources: ["general_n2"]
@@ -444,7 +444,7 @@ entries:
         document_date: 2026-11-15
   - post: "2026-11-21-power-electronics-customer-project-manager-interview.md"
     recorded_at: 2026-11-21
-    status: current
+    status: removed
     topic: "Business / Interview: anonymized technical customer project manager for power electronics"
     source_selection: guided
     learning_sources: ["20261025_Unit8__振り返り_教材.pdf"]
